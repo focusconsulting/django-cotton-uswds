@@ -130,4 +130,4 @@ See [UBIQUITOUS_LANGUAGE.md](UBIQUITOUS_LANGUAGE.md) for a glossary of canonical
 
 ## License
 
-MIT
+[MIT](LICENSE) © Focus Consulting
