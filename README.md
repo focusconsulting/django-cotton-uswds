@@ -130,4 +130,4 @@ See [UBIQUITOUS_LANGUAGE.md](UBIQUITOUS_LANGUAGE.md) for a glossary of canonical
 
 ## License
 
-[MIT](LICENSE) © Focus Consulting
+[MIT](https://github.com/focusconsulting/django-cotton-uswds/blob/main/LICENSE) © Focus Consulting
